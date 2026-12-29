@@ -1,0 +1,19 @@
+MK-Type-Auto — Persian typing assistant for Windows
+Copyright (C) 2026
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. The full license text is available at https://www.gnu.org/licenses/gpl-3.0.html
+
+This program links statically against Telegram's TinyASR speech recognition
+library (https://github.com/dkaraush/tinyasr), which is also licensed under
+GPL-3.0-or-later. The INT4 model packs (fa.tzf, en-fa.tzf, silero_vad.onnx)
+are distributed by TelegramMessenger on Hugging Face under GPL-3.0-or-later,
+with an additional permission for app stores.
+
+Third-party assets:
+ - Vazirmatn font by Saber Rastikerdar — SIL Open Font License 1.1
+   https://github.com/rastikerdar/vazirmatn
+ - Persian word frequencies derived from the `wordfreq` corpus data
+   (CC-BY-SA subsets) — https://github.com/rspeer/wordfreq
